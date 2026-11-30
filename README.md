@@ -5,5 +5,5 @@ A simple medical website developed using HTML and CSS  to connect patients and d
 -HTML
 -CSS
 ## Group Members
--Sahar Fatima
--Ayesha Moazzam
+-Sahar Fatima (26F-0755)
+-Ayesha Moazzam (26F-0510)
